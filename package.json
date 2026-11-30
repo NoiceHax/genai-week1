@@ -1,0 +1,26 @@
+{
+  "name": "genai-week1-assignments",
+  "version": "1.0.0",
+  "description": "AI Engineering week 1: six independent Express + Gemini/LangChain applications",
+  "type": "module",
+  "scripts": {
+    "start:01": "node 01-customer-support/src/server.js",
+    "start:02": "node 02-interview-evaluator/src/server.js",
+    "start:03": "node 03-career-research/src/server.js",
+    "start:04": "node 04-university-helpdesk/src/server.js",
+    "start:05": "node 05-expense-assistant/src/server.js",
+    "start:06": "node 06-shopping-advisor/src/server.js",
+    "test": "node --test \"*/test/*.test.js\""
+  },
+  "license": "ISC",
+  "dependencies": {
+    "@google/genai": "^3.6.1",
+    "@langchain/core": "^1.5.1",
+    "@langchain/google": "^0.2.17",
+    "@langchain/tavily": "^1.2.1",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "langchain": "^1.6.8",
+    "zod": "^4.6.7"
+  }
+}
